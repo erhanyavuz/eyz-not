@@ -38,6 +38,15 @@ gönderilmez.</li>
 Sınırlı Kullanım koşulları dahil, uyar.</li>
 </ul>
 
+<h2>EyZ Mail: ayar yedeği (isteğe bağlı)</h2>
+<p>Aynı geliştiricinin kişisel posta uygulaması EyZ Mail, Google'da EyZ Not ile aynı uygulama kaydını kullanır; bu yüzden izin
+penceresinde "EyZ Not" adı görünür. EyZ Mail yalnız <code>https://www.googleapis.com/auth/drive.appdata</code> iznini ister ve yalnız
+sen yedeklemeyi açarsan aynı gizli uygulama klasörüne tek bir dosya yazar: posta hesabı ayarların, hesap parolaların ve uygulama
+ayarların. Bu dosya telefondan çıkmadan önce senin belirlediğin yedek parolasıyla şifrelenir (AES-256-GCM); parola hiçbir yere
+gönderilmez, unutulursa yedek açılamaz. E-postaların kendisi Drive'a yazılmaz. EyZ Mail, EyZ Not'un dosyalarına; EyZ Not da bu yedek
+dosyasına dokunmaz. Yedeklemeyi EyZ Mail'de Ayarlar › Yedekleme bölümünden kapatabilir, Drive'daki yedeği de oradan silebilirsin.
+Bu sayfadaki Google verisi kuralları EyZ Mail için de geçerlidir.</p>
+
 <h2>Yapay zekâ özellikleri (isteğe bağlı)</h2>
 <p>Yapay zekâ özellikleri kapalı gelir. Kullanmak için kendi sağlayıcını (ör. Anthropic, Google, OpenAI, OpenRouter) ve kendi API
 anahtarını eklersin; anahtar telefonda saklanır. Bir yapay zekâ özelliğini kullandığında, o işlem için gereken not içeriği doğrudan
@@ -86,6 +95,15 @@ to any other third party, and are not used for advertising or to train AI models
 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the
 Limited Use requirements.</li>
 </ul>
+
+<h2>EyZ Mail: settings backup (optional)</h2>
+<p>EyZ Mail, a personal mail app by the same developer, uses the same Google app registration as EyZ Not, so the consent window
+shows the name "EyZ Not". EyZ Mail requests only the <code>https://www.googleapis.com/auth/drive.appdata</code> scope and, only if you
+turn backup on, writes a single file to the same hidden app data folder: your mail account settings, account passwords and app
+settings. The file is encrypted on the phone with a backup passphrase you choose (AES-256-GCM) before it leaves the phone; the
+passphrase is never sent anywhere, and the backup cannot be opened if it is forgotten. Your e-mails themselves are not written to
+Drive. EyZ Mail does not touch EyZ Not's files, and EyZ Not does not touch this backup file. You can turn backup off, and delete the
+backup from Drive, in EyZ Mail under Settings › Backup. The Google data rules on this page apply to EyZ Mail as well.</p>
 
 <h2>AI features (optional)</h2>
 <p>AI features are off by default. To use them you add your own provider (for example Anthropic, Google, OpenAI or OpenRouter) and
